@@ -8,7 +8,6 @@
 * Logged-in users can view photos.
 * Logged in users can edit photo title, photo body and photo location.
 * Logged-in users can delete their photos.
-* Logged-in users can view photos.
 
 ## 3. Comments
 * Logged-in users can create comments.
