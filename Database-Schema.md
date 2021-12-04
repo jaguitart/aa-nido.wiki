@@ -17,8 +17,8 @@
 | column       | data type | details                |
 |----------    |-----------|------------------------|
 | id           | integer   | not null, primary key  |
-| imagenTitle  | varchar   | not null               |
-| imagenUrl    | varchar   | not null               |
+| imageTitle  | varchar   | not null               |
+| imageUrl    | varchar   | not null               |
 | imageLocation| varchar   | not null               |
 | imageBody    | text      | not null               |
 | userId       | integer   | not null, foreign key  |
