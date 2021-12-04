@@ -41,5 +41,5 @@
 
 
 * `userId` references `users` table
-* `imageId` references `image` table
+* `imageId` references `images` table
 * `albumId` references `albums` table
