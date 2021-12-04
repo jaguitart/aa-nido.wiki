@@ -21,7 +21,6 @@
 | imageBody    | text      | not null               |
 | userId       | integer   | not null, foreign key  |
 | albumId      | integer   | not null, foreign key  |
-| albumId      | integer   | not null, foreign key  |
 
 ## Comments
 | column       | data type | details               |
