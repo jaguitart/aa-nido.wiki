@@ -1,4 +1,4 @@
-# [Database Diagram](https://dbdiagram.io/d/61abe78e8c901501c0e0be72)
+[Database Diagram](https://dbdiagram.io/d/61abe78e8c901501c0e0be72)
 
 ![Database Diagram](https://raw.githubusercontent.com/jaguitart/aa-nido/master/backend/db/db-aa-nido.png)
 
