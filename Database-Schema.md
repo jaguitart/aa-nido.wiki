@@ -6,10 +6,10 @@
 | id              | integer   | not null, primary key |
 | username        | varchar   | not null, unique      |
 | email           | varchar   | not null, unique      |
-| first_name      | varchar   | not null              |
-| last_name       | varchar   | not null              |
+| firstName      | varchar   | not null              |
+| lastName       | varchar   | not null              |
 | country         | varchar   | not null              |
-| hashed_password | varchar   | not null              |
+| hashedPassword | varchar   | not null              |
 
 ## Images
 | column       | data type | details                |
