@@ -1,6 +1,6 @@
 # [Database Diagram](https://dbdiagram.io/d/61abe78e8c901501c0e0be72)
 
-![Esta es una imagen de ejemplo](https://ejemplo.com/imagen.jpg)
+![Esta es una imagen de ejemplo](https://dbdiagram.io/d/61abe78e8c901501c0e0be72)
 
 ## Users
 | column          | data type | details               |
