@@ -1,4 +1,4 @@
-# [Database Diagram](link de la imagen)
+# [Database Diagram](https://dbdiagram.io/d/61abe78e8c901501c0e0be72)
 
 ## Users
 | column          | data type | details               |
