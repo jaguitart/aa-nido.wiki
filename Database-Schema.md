@@ -1,6 +1,6 @@
 # [Database Diagram](https://dbdiagram.io/d/61abe78e8c901501c0e0be72)
 
-![Esta es una imagen de ejemplo](https://dbdiagram.io/d/61abe78e8c901501c0e0be72)
+![Database Diagram](https://raw.githubusercontent.com/jaguitart/aa-nido/master/backend/db/db-aa-nido.png)
 
 ## Users
 | column          | data type | details               |
@@ -8,10 +8,10 @@
 | id              | integer   | not null, primary key |
 | username        | varchar   | not null, unique      |
 | email           | varchar   | not null, unique      |
-| firstName      | varchar   | not null              |
-| lastName       | varchar   | not null              |
+| firstName      | varchar   | not null               |
+| lastName       | varchar   | not null               |
 | country         | varchar   | not null              |
-| hashedPassword | varchar   | not null              |
+| hashedPassword | varchar   | not null               |
 
 ## Images
 | column       | data type | details                |
